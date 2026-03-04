@@ -1,0 +1,1 @@
+rootProject.name = "enums-dates-and-records"
