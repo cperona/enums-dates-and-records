@@ -8,3 +8,5 @@ Objectives: Create enums, use them in conditions and classes, and extractgit  us
 3. Add methods inside the enum to show that enums can contain logic (e.g., a getColor() method for each Level value).
 
 4. Convert a String to an enum using valueOf and handle errors when the provided value is invalid.
+
+ITA.S1.09
